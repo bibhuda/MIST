@@ -1,0 +1,21 @@
+{
+  "name": "mist-language",
+  "displayName": "MIST Language",
+  "description": "Simple helper: MIST terminal and Run commands",
+  "version": "0.0.1",
+  "engines": { "vscode": "^1.70.0" },
+  "activationEvents": ["onCommand:mist.openTerminal","onCommand:mist.runFile","onCommand:mist.pkgCreate"],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      { "command": "mist.openTerminal", "title": "MIST: Open REPL" },
+      { "command": "mist.runFile", "title": "MIST: Run File" },
+      { "command": "mist.pkgCreate", "title": "MIST: Create Package" }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "echo prepublish",
+    "compile": "echo skip"
+  },
+  "devDependencies": {}
+}

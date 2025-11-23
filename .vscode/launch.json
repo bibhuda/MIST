@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run MIST file (Terminal)",
+      "type": "pwa-terminal",
+      "request": "launch",
+      "command": "${workspaceFolder}/mist run \"${file}\"",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build MIST",
+      "type": "shell",
+      "command": "gcc -std=c99 -O2 -o mist mist.c",
+      "group": { "kind": "build", "isDefault": true }
+    },
+    {
+      "label": "Run current MIST file",
+      "type": "shell",
+      "command": "${workspaceFolder}/mist run \"${file}\"",
+      "presentation": { "panel": "shared", "echo": true, "reveal": "always" }
+    },
+    {
+      "label": "Open MIST REPL",
+      "type": "shell",
+      "command": "${workspaceFolder}/mist",
+      "presentation": { "panel": "dedicated", "reveal": "always" }
+    }
+  ]
+}

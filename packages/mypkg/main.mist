@@ -1,0 +1,2 @@
+// packages/mypkg/main.mist
+print("mypkg loaded (from local packages/ directory)");

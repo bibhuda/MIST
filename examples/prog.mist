@@ -1,0 +1,3 @@
+// examples/prog.mist
+import "mypkg";
+print("Back in prog.mist");
